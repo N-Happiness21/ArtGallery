@@ -133,5 +133,5 @@ where artist_ID = 1;
 
   
 
-## Entity Relationships
+
 
