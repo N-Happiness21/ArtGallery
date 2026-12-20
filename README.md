@@ -130,7 +130,7 @@ Artworks are linked to exhibitions through the `Entry` table (e.g. artwork `200`
 update Artist
 set artist_Surname = 'Star'
 where artist_ID = 1;
-
+```
   
 
 
