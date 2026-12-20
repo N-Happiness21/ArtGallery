@@ -132,6 +132,9 @@ set artist_Surname = 'Star'
 where artist_ID = 1;
 ```
   
+## Author
+
+**Ntokozo Happiness Tshabalala** 
 
 
 
